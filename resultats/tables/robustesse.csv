@@ -1,0 +1,3 @@
+examen,R2_surface_bas,R2_surface_haut,campagnes_gagnees_contre_XGBoost,campagnes_gagnees_contre_Forêt aléatoire,campagnes_gagnees_contre_Extra-Trees,campagnes_gagnees_contre_SVR
+prevision,0.5709,0.6705,7,8,8,6
+estimation,0.7917,0.8426,8,9,9,8

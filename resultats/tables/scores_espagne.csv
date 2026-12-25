@@ -1,0 +1,7 @@
+examen,modele,R2,R2_surface,RMSE_t_ha,MAE_t_ha,biais_t_ha
+prevision,Moyenne de la province,0.4589,0.4090,0.8298,0.6516,-0.0037
+prevision,NDVI maximal seul,0.3427,0.3490,0.9145,0.7383,0.0002
+prevision,Processus gaussien,0.6812,0.7140,0.6369,0.4963,0.0288
+estimation,Moyenne de la province,0.4576,0.4044,0.8307,0.6512,-0.0103
+estimation,NDVI maximal seul,0.3506,0.3580,0.9090,0.7325,0.0003
+estimation,Processus gaussien,0.7644,0.8202,0.5476,0.4147,0.0052

@@ -1,0 +1,9 @@
+date,examen,R2,R2_surface,RMSE_t_ha,MAE_t_ha,biais_t_ha,demi_intervalle_80,couverture_80
+fin_fevrier,prevision,0.5656,0.5563,0.6792,0.5365,-0.0259,0.7979,0.7806
+fin_fevrier,estimation,0.7640,0.8046,0.5006,0.3782,-0.0009,0.6244,0.8189
+fin_mars,prevision,0.6562,0.6735,0.6042,0.4744,-0.0280,0.7492,0.7998
+fin_mars,estimation,0.7795,0.8204,0.4839,0.3645,-0.0027,0.6057,0.8237
+fin_avril,prevision,0.6417,0.6623,0.6168,0.4867,-0.0403,0.7719,0.8070
+fin_avril,estimation,0.7833,0.8221,0.4797,0.3621,-0.0067,0.6123,0.8453
+fin_mai,prevision,0.6293,0.6442,0.6274,0.4926,-0.0612,0.7765,0.8022
+fin_mai,estimation,0.7822,0.8198,0.4809,0.3607,-0.0080,0.6117,0.8393

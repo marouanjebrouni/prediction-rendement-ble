@@ -1,0 +1,7 @@
+sources,examen,R2,R2_surface,RMSE_t_ha,MAE_t_ha,biais_t_ha
+Images et météo,prevision,0.6293,0.6442,0.6274,0.4926,-0.0612
+Images et météo,estimation,0.7822,0.8198,0.4809,0.3607,-0.0080
+Images seules,prevision,0.6209,0.6296,0.6344,0.4994,-0.0350
+Images seules,estimation,0.7816,0.8165,0.4816,0.3621,-0.0063
+Météo seule,prevision,0.4728,0.4130,0.7482,0.5934,-0.0880
+Météo seule,estimation,0.7629,0.7948,0.5017,0.3865,-0.0010
